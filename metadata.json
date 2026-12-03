@@ -1,0 +1,6 @@
+{
+  "name": "H9loop TriForge",
+  "description": "Idea in. App out. Three-agent product planning, UX design, and plain-web builder workbench for H9loop Exercise 3.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
